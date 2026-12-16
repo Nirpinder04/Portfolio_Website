@@ -22,3 +22,4 @@ Nirpinder_Project-_3/
     ├── index.html
     └── style.css
     └── README.md
+    └── photo.png
