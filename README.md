@@ -17,3 +17,5 @@ Nirpinder_Project-_3/
     └── Portfolio.html
     └── README.md
     └── photo.png
+    └── Challenges & Solutions Documentation.pdf
+    └── Nirpinder_Singh 2610992884.pdf
