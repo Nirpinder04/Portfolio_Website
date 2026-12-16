@@ -19,7 +19,7 @@ A personal portfolio website designed to showcase academic background, technical
 Nirpinder_Project-_3/
 
 ├── Portfolio/
-    ├── index.html
-    └── style.css
+    ├── Portfolio.css
+    └── Portfolio.html
     └── README.md
     └── photo.png
