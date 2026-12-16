@@ -10,7 +10,7 @@ A personal portfolio website designed to showcase academic background, technical
 ## Folder Structure
 
 ```text
-Nirpinder_Project-_3/
+
 
 ├── Portfolio/
     ├── Portfolio.css
