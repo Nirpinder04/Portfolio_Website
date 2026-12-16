@@ -1,10 +1,11 @@
-# Projects
+Web Development Projects
+Hi! I'm Nirpinder Singh, a Computer Science Engineering (AI & ML) student at Chitkara University with a focus on front-end web development, responsive layouts, and clean UI design.
 
-Hi! I'm **Nirpinder Singh**, a Computer Science Engineering (AI & ML) student at Chitkara University with a focus on front-end web development, responsive layouts, and clean UI design.
+This repository showcases three responsive web development projects built using HTML5, CSS3, and Bootstrap 5.3.
 
-This repository showcase one responsive web development projects built using HTML5, CSS3, and Bootstrap 5.3.
+Projects Included
 
-###  Personal Portfolio Website
+###  3.Personal Portfolio Website
 A personal portfolio website designed to showcase academic background, technical skills, featured projects, and contact details.
 * **Key Features:**
   * Clean, mobile-friendly layout with intuitive navigation
