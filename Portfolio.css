@@ -5,7 +5,7 @@
 }
 
 :root {
-  /* Colors */
+  
   --gold: #d8b64c;
   --gold-dark: #a17e20;
   --gold-accent: #c49a25;
@@ -19,12 +19,9 @@
   --white: #ffffff;
   --green: #4ca878;
 
-  /* Fonts */
   --font-body: "DM Sans", sans-serif;
   --font-heading: "Manrope", sans-serif;
-
-  /* Layout & Shadows */
-  --radius-card: 19px;
+   --radius-card: 19px;
   --radius-pill: 99px;
   --shadow-card: 0 12px 35px rgba(89, 67, 13, 0.1);
   --shadow-hover: 0 18px 35px rgba(35, 79, 131, 0.16);
@@ -86,7 +83,6 @@ a {
   right: -220px;
 }
 
-/* Header & Navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -144,7 +140,6 @@ a {
   margin-left: 5px;
 }
 
-/* Pure CSS Mobile Menu Controls */
 .menu-checkbox {
   display: none;
 }
@@ -169,7 +164,6 @@ a {
   content: "×";
 }
 
-/* Hero Section */
 .section {
   padding-top: 78px;
 }
@@ -459,7 +453,7 @@ h1 span,
   font-weight: 800;
 }
 
-/* Section Headings & Cards */
+
 .section-heading {
   margin-bottom: 27px;
 }
@@ -483,7 +477,6 @@ h1 span,
   box-shadow: var(--shadow-card);
 }
 
-/* About Section */
 .about-grid {
   display: grid;
   grid-template-columns: 1.45fr 0.8fr;
@@ -546,7 +539,7 @@ h1 span,
   margin-bottom: 24px;
 }
 
-/* Education Timeline */
+
 .timeline {
   display: grid;
   gap: 15px;
@@ -596,7 +589,6 @@ h1 span,
   font-weight: 700;
 }
 
-/* Skills Section */
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -648,8 +640,6 @@ h1 span,
   font-size: 0.68rem;
   font-weight: 800;
 }
-
-/* Achievements Section */
 .achievement-panel {
   padding: 27px;
   display: grid;
@@ -697,8 +687,6 @@ h1 span,
   font-size: 0.78rem;
   margin: 12px 4px 0;
 }
-
-/* Projects Section */
 .project-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -786,8 +774,6 @@ h1 span,
   background: var(--blue-soft);
   color: var(--blue);
 }
-
-/* Contact Section */
 .contact-section {
   padding-bottom: 65px;
 }
@@ -859,7 +845,6 @@ h1 span,
   margin-left: 10px;
 }
 
-/* Footer */
 .footer {
   display: flex;
   align-items: center;
@@ -878,7 +863,6 @@ h1 span,
   color: var(--white);
 }
 
-/* Pure CSS Entrance & Floating Animations */
 .reveal {
   animation: fadeUp 0.75s ease both;
 }
@@ -903,9 +887,6 @@ h1 span,
   }
 }
 
-/* Responsive Media Queries */
-
-/* Tablets & Small Laptops */
 @media (max-width: 900px) {
   .nav-links {
     gap: 14px;
@@ -925,8 +906,6 @@ h1 span,
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
-/* Mobile Devices */
 @media (max-width: 680px) {
   .container {
     width: min(100% - 28px, 540px);
@@ -1098,8 +1077,6 @@ h1 span,
     width: 100%;
   }
 }
-
-/* Extra-Small Phones */
 @media (max-width: 420px) {
   .skill-grid {
     grid-template-columns: 1fr;
